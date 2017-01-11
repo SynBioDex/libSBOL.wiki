@@ -1,4 +1,4 @@
-When you release a new libsBOL build, please:
+When you release a new libSBOL build, please:
 
 1. Update the README.md to reflect the version number.
 2. Create Windows and Mac OSX installers.
