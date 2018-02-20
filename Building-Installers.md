@@ -1,5 +1,5 @@
 A new release of libSBOL will accompanied by binary installers for Windows. We currently provide installers for 32-bit and 64-bit builds of libSBOL on Windows. We use [Inno setup](http://www.jrsoftware.org/isinfo.php) to compile installers. Download and install Inno setup, and build both 32-bit and 64-bit version of libSBOL on Windows. Then, use the [scripts here](https://github.com/SynBioDex/libSBOL/tree/master/installer) to compile installers. 
 
-Make sure to update the version number when you release a new version. Check [this line](https://github.com/SynBioDex/libSBOL/blob/master/installer/Win32_installer.iss#L5) and [this line](https://github.com/SynBioDex/libSBOL/blob/master/installer/Win64_installer.iss#L5). 
+**Make sure to update the version number when you release a new version. Check [this line](https://github.com/SynBioDex/libSBOL/blob/master/installer/Win32_installer.iss#L5) and [this line](https://github.com/SynBioDex/libSBOL/blob/master/installer/Win64_installer.iss#L5). **
 
 Also, make sure that you are using the right paths. Check these lines [here](https://github.com/SynBioDex/libSBOL/blob/master/installer/Win32_installer.iss#L39-L40) and [here](https://github.com/SynBioDex/libSBOL/blob/master/installer/Win64_installer.iss#L39-L40). The path should match with the Cmake Install directory you used to build libSBOL.
